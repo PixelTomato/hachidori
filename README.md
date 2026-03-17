@@ -1,4 +1,3 @@
-
 # Hachidori • ハチドリ
 
 A simple software rendering experiment written in C with minimal external dependencies. 
